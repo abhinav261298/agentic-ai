@@ -1,0 +1,53 @@
+MakerVerse Manufacturing Platform
+
+MakerVerse is a manufacturing quotation platform that allows customers
+to request manufacturing quotes by uploading 3D CAD files.
+
+Customers can upload STEP, STP, and STL files for manufacturing
+requirements. The platform supports multiple manufacturing technologies,
+including CNC machining, FDM, SLS, and SLA.
+
+When a customer uploads a CAD file, the system processes the file and
+uses information such as manufacturing technology, material, finishing
+requirements, and part characteristics to support quotation generation.
+
+Customers can create a quotation request and submit it to suppliers.
+Suppliers can review quotation requests and provide their pricing and
+delivery information.
+
+The platform supports multiple suppliers. Supplier data and supplier
+operations are isolated from other suppliers using tenant-level data
+isolation.
+
+Authentication and authorization are used to control access to the
+platform. Different users can have different roles and permissions.
+Role-Based Access Control is used to restrict access to protected
+operations.
+
+Suppliers can be invited to the platform through an email invitation
+process. The invitation contains a secure token that allows the invited
+supplier to complete registration.
+
+The platform uses PostgreSQL as its primary relational database.
+Backend services are implemented using Node.js and TypeScript.
+
+Background processing is used for operations such as sending supplier
+notifications, processing scheduled activities, and generating reports.
+
+AWS services such as S3, SQS, SNS, and Lambda can be used for file
+storage, asynchronous processing, notifications, and background
+workflows.
+
+The platform also integrates with external services for business
+operations. These integrations can include inventory management,
+purchase orders, supplier workflows, and document management.
+
+A quotation can go through multiple business states before it becomes
+an order. The system needs to maintain data consistency when multiple
+requests are processed concurrently.
+
+Audit information can be maintained for important business operations
+so that changes and actions can be tracked.
+
+The platform is designed as a backend-heavy enterprise application
+with APIs consumed by web-based frontend applications.

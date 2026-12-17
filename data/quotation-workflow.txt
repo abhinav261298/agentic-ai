@@ -1,0 +1,56 @@
+MakerVerse Quotation Workflow
+
+Customer CAD Upload
+
+A customer begins the quotation process by uploading a 3D CAD file to the
+MakerVerse platform. Supported file formats are STEP, STP, and STL. The
+platform validates the uploaded file and extracts part geometry information
+for use during quotation generation.
+
+Manufacturing Requirements
+
+When submitting a quotation request, the customer specifies manufacturing
+requirements alongside the CAD file. These requirements include the
+manufacturing technology (CNC machining, FDM, SLS, or SLA), the desired
+material, surface finishing requirements, and any other part-specific
+characteristics such as tolerances or quantities. These parameters directly
+affect the complexity and cost of manufacturing.
+
+Quotation Request Submission
+
+Once the CAD file is uploaded and manufacturing requirements are specified,
+the customer creates a formal quotation request and submits it to one or more
+suppliers available on the platform. The quotation request captures all the
+information a supplier needs to prepare a price and delivery estimate.
+
+Supplier Review and Pricing
+
+Suppliers receive the quotation request and review the CAD file, manufacturing
+technology, material, and finishing requirements. Based on this information,
+each supplier prepares their own quote, which includes a price and an estimated
+delivery timeline. Different suppliers may offer different pricing and lead
+times for the same request.
+
+Quotation Approval and Comparison
+
+The customer reviews the quotes received from suppliers. The customer can
+compare pricing, delivery timelines, and supplier information before making a
+decision. The platform supports multiple suppliers responding to the same
+quotation request, allowing the customer to choose the most suitable offer.
+
+Order Conversion
+
+Once the customer selects and approves a supplier quote, the quotation is
+converted into an order. A quotation moves through multiple business states
+during its lifecycle: from submitted, through under review and quoted, to
+approved, and finally to ordered. The platform maintains data consistency
+across these state transitions, particularly when multiple quotation requests
+are being processed at the same time.
+
+Audit and Tracking
+
+The platform maintains audit information for important actions in the quotation
+workflow, such as quote submissions, approvals, and order conversions. This
+allows changes and decisions to be tracked over time for compliance and
+operational review purposes.
+
